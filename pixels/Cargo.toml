@@ -1,0 +1,6 @@
+[package]
+name = "pixels"
+version = "0.1.0"
+edition = "2021"
+description = "Pixel loops of RustStone, compiled for speed while the rest is compiled for size"
+publish = false
