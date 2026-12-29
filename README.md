@@ -73,6 +73,10 @@ Lười viết hướng dẫn? Chọn **Ghi hướng dẫn** trong menu của th
 
 Bấm `Ctrl + F11`, kéo một vùng (hoặc bấm vào cửa sổ, hoặc `Enter` để lấy cả màn hình), đếm 3-2-1 là quay. Bấm `Ctrl + F11` lần nữa là có file MP4 nằm sẵn trong thư mục ảnh.
 
+<div align="center">
+<img src="docs/images/record-bar.png" alt="Thanh quay: đang quay, bật micro và webcam, tạm dừng, đã lưu" width="640">
+</div>
+
 - `Ctrl + F12` để tạm dừng. Thanh quay có luôn nút dừng, bỏ, bật tắt tiếng máy. Thanh và khung **không lọt vào video**.
 - **Micro luôn tắt** cho tới khi bạn tự bấm nút micro, và lúc bật thì nút đỏ rực, khỏi sợ lộ chuyện nhà.
 - Đang quay thì cạnh đồng hồ có chấm đỏ: bấm là dừng và lưu, chuột phải để tạm dừng, bật tắt micro hoặc bỏ. Khi dùng Remote Desktop mà quay cả màn hình, thanh quay ẩn đi và chấm đỏ lo hết.
@@ -83,6 +87,14 @@ Bấm `Ctrl + F11`, kéo một vùng (hoặc bấm vào cửa sổ, hoặc `Ente
 - Quay xong: **Mở**, **Mở thư mục**, **Chép** để dán thẳng vào chat, **Cắt**, hoặc **Xóa** (lỡ tay thì có **Hoàn tác**).
 - **Cắt** để bỏ đầu đuôi thừa, chính xác từng hình, video 10 phút chỉ vài giây. Phần bị cắt không còn nằm trong file mới. Cần ảnh động thì bấm **Lưu GIF**: biết trước file nặng cỡ nào. Bản gốc luôn giữ nguyên. Video quay từ trước thì vào menu **Cắt video...**, nhưng chỉ nhận video do RustStone quay.
 - Máy sập giữa chừng? Lần mở sau RustStone tự cứu phần đã quay rồi báo một câu. Ổ gần đầy thì tự dừng và lưu.
+
+### ✂️ Cắt đầu đuôi, xuất GIF ngay tại chỗ
+
+<div align="center"><img src="docs/images/record-cut.png" alt="Cửa sổ Cắt video" width="820"></div>
+
+### ⏰ Hẹn giờ rồi đi pha trà
+
+<div align="center"><img src="docs/images/record-timer.png" alt="Hộp hẹn giờ quay" width="400"></div>
 
 30 hay 60 hình mỗi giây, đếm ngược, vòng tròn chỗ bấm chuột, phím tắt: chỉnh trong **Cài đặt > Quay**.
 
