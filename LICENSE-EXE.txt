@@ -1,0 +1,30 @@
+GIẤY PHÉP SỬ DỤNG RUSTSTONE CAPTURE (MIỄN PHÍ)
+Copyright (c) 2026 thuanld. Giữ mọi quyền.
+
+1. Bạn được dùng phần mềm này miễn phí, trên bao nhiêu máy cũng được, cho việc cá nhân, học tập, công ty và công việc có thu tiền. Ảnh, video và mọi thứ bạn làm ra bằng phần mềm là của bạn.
+2. Bạn được sao chép và chia sẻ miễn phí file gốc, còn nguyên vẹn và kèm giấy phép này.
+3. Nếu chưa có đồng ý bằng văn bản của tác giả, bạn không được:
+   - bán, cho thuê hoặc thu tiền để cung cấp phần mềm này, dù bán riêng hay gộp trong sản phẩm khác;
+   - sửa đổi phần mềm rồi phát hành lại;
+   - đổi tên, gỡ ghi chú bản quyền hoặc nhận phần mềm là của mình.
+4. Phần mềm được cung cấp nguyên trạng, không kèm bảo đảm nào. Trong phạm vi pháp luật cho phép, tác giả không chịu trách nhiệm về thiệt hại phát sinh từ việc dùng phần mềm.
+5. Các thành phần mã nguồn mở đi kèm giữ giấy phép riêng của chúng, ghi ở phần dưới hoặc trong THIRD-PARTY.txt. Giấy phép này không hạn chế quyền mà các giấy phép đó cho bạn.
+6. Giấy phép này áp dụng từ bản 0.2.1. Các bản trước giữ giấy phép MIT đã kèm theo chúng.
+
+Nếu hai bản ngôn ngữ khác nhau, bản tiếng Việt được ưu tiên.
+
+
+RUSTSTONE CAPTURE FREEWARE LICENCE
+Copyright (c) 2026 thuanld. All rights reserved.
+
+1. You may use this software free of charge, on any number of computers, for personal, educational, business and paid work. The pictures, videos and everything else you make with it are yours.
+2. You may copy and share the original file free of charge, unchanged and together with this licence.
+3. Without the author's written consent you may not:
+   - sell, rent or charge for providing this software, alone or as part of another product;
+   - modify the software and distribute the result;
+   - rename it, remove its copyright notices or claim it as your own.
+4. The software is provided "as is", without warranty of any kind. To the extent permitted by law, the author is not liable for any damages arising from its use.
+5. The open source components it contains keep their own licences, given below or in THIRD-PARTY.txt. Nothing here limits the rights those licences give you.
+6. This licence applies from version 0.2.1. Earlier versions keep the MIT licence they came with.
+
+If the two language versions differ, the Vietnamese one prevails.
