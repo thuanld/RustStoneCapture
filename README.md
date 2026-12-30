@@ -62,8 +62,11 @@ Bí kíp: phần chạy nền chỉ giữ đúng việc chờ phím tắt. Edito
 | Cửa sổ / đối tượng dưới chuột | `Shift + PrtSc` |
 | Vùng chữ nhật | `Ctrl + PrtSc` |
 | Vùng vẽ tay | `Ctrl + Shift + PrtSc` |
+| Vùng chữ nhật rồi ghim lên màn hình | `Ctrl + F9` |
 | Cửa sổ cuộn (trang dài) | `Ctrl + Alt + PrtSc` |
 | Vùng cỡ cố định, chụp lại vùng trước | tự đặt trong Cài đặt |
+
+**Ghim để vừa nhìn vừa làm.** `Ctrl + F9`, kéo một vùng: ảnh nằm yên đúng chỗ đó, nổi trên mọi cửa sổ, không cướp bàn phím. Kéo để dời, lăn chuột để phóng to thu nhỏ, `Ctrl` + lăn để nhìn xuyên qua, `1` để về cỡ thật. Bấm đúp để mở trong editor, `Esc` hoặc chuột giữa để đóng, chuột phải để xem hết. Muốn ảnh nào chụp cũng ghim thì chọn trong **Sau khi chụp**; trong editor có **Ảnh > Ghim lên màn hình**. Ghim được 30 ảnh một lúc, lỡ đóng thì tìm trong **Gần đây**: ảnh ghim và ảnh đóng trong editor dùng chung danh sách này, giữ 30 ảnh mới nhất.
 
 Có luôn hẹn giờ 3 / 5 / 10 giây, tự chụp theo chu kỳ, chụp kèm con trỏ chuột. Thanh chụp nổi trên màn hình nhưng **không lọt vào ảnh**, khỏi phải ẩn tay.
 
@@ -151,7 +154,7 @@ Mẹo nhỏ:
 - **Ảnh > Tìm thông tin nhạy cảm** tìm e-mail, số điện thoại, số thẻ, mã bí mật, địa chỉ IP, địa chỉ web, ngày tháng rồi che giúp. Địa chỉ web và ngày tháng thì tự tick khi cần, lần sau nó nhớ. Có thể còn sót, nhất là địa chỉ MAC và IPv6 vì thường không nhận ra được, nên xem lại trước khi gửi.
 - Lỡ đóng ảnh? **Tệp > Gần đây**, hoặc **Gần đây** trong menu của thanh chụp và khay hệ thống, mở lại được, chú thích vẫn sửa được. Muốn giữ lâu thì **Lưu để sửa sau** ra file `.rstone`.
 
-Lưu được PNG, JPG, BMP, GIF, TIF. In được luôn, có **In cả bộ** gom mọi tab thành một PDF.
+Lưu được PNG, JPG, BMP, GIF, TIF và WebP không mất chất lượng: ảnh chữ và giao diện thường chỉ bằng nửa file PNG, ảnh chụp thật thì giảm ít hơn (mỗi cạnh tối đa 16383 điểm; dài hơn hoặc máy thiếu bộ nhớ thì lưu PNG). In được luôn, có **In cả bộ** gom mọi tab thành một PDF.
 
 </details>
 
@@ -169,7 +172,7 @@ Lưu được PNG, JPG, BMP, GIF, TIF. In được luôn, có **In cả bộ** g
 
 - Quay video mới có phần cơ bản: cắt được đầu đuôi và xuất GIF, nhưng chưa bỏ được khúc giữa. Webcam chưa có ô xem trước, chỉ thấy mình khi mở video.
 - Chỉ chạy trên Windows. Mới thử trên **Windows 11**, chưa thử Windows 10.
-- Đây là bản **0.2.1**, còn mới. Gặp bug thì [mở issue](https://github.com/thuanld/RustStoneCapture/issues), kèm ảnh chụp càng tốt (có app rồi đó 😏).
+- Đây là bản **0.3.0**, còn mới. Gặp bug thì [mở issue](https://github.com/thuanld/RustStoneCapture/issues), kèm ảnh chụp càng tốt (có app rồi đó 😏).
 - App không có mã kết nối mạng: ảnh nằm trên máy bạn. Mặc định ảnh lưu ở `Pictures\RustStone`.
 - Ảnh vừa đóng được giữ lại trên máy để sửa tiếp: 30 ảnh gần nhất, tối đa 14 ngày và 500 MB. Chúng **không mã hóa** và còn cả phần đã che hoặc cắt bỏ. Tắt hoặc xóa hết trong Cài đặt. Ảnh đang sửa mà chưa lưu ra file (chép thôi thì chưa tính) có bản nháp tạm, cũng không mã hóa, kể cả khi đã tắt phần giữ ảnh: máy sập hay Windows bị tắt ngang thì lần sau RustStone hỏi mở lại, còn đóng bình thường thì bản nháp bị xóa ngay. File `.rstone` cũng vậy, nên đừng gửi nó thay cho ảnh.
 
