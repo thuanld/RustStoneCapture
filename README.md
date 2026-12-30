@@ -7,7 +7,7 @@
 **1 file exe. Khoảng 2 MB. Không cài đặt. Miễn phí.**
 
 [![Tải về](https://img.shields.io/github/v/release/thuanld/RustStoneCapture?label=T%E1%BA%A3i%20v%E1%BB%81&color=5B21B6)](https://github.com/thuanld/RustStoneCapture/releases/latest)
-[![Miễn phí](https://img.shields.io/badge/license-Freeware-4D7C0F)](LICENSE-EXE.txt)
+[![Miễn phí](https://img.shields.io/badge/license-Freeware-4D7C0F)](LICENSE)
 ![Windows 11](https://img.shields.io/badge/Windows-11-0284C7)
 ![Rust](https://img.shields.io/badge/made%20with-Rust-E11D48)
 
@@ -69,6 +69,8 @@ Bí kíp: phần chạy nền chỉ giữ đúng việc chờ phím tắt. Edito
 **Ghim để vừa nhìn vừa làm.** `Ctrl + F9`, kéo một vùng: ảnh nằm yên đúng chỗ đó, nổi trên mọi cửa sổ, không cướp bàn phím. Kéo để dời, lăn chuột để phóng to thu nhỏ, `Ctrl` + lăn để nhìn xuyên qua, `1` để về cỡ thật. Bấm đúp để mở trong editor, `Esc` hoặc chuột giữa để đóng, chuột phải để xem hết. Muốn ảnh nào chụp cũng ghim thì chọn trong **Sau khi chụp**; trong editor có **Ảnh > Ghim lên màn hình**. Ghim được 30 ảnh một lúc, lỡ đóng thì tìm trong **Gần đây**: ảnh ghim và ảnh đóng trong editor dùng chung danh sách này, giữ 30 ảnh mới nhất.
 
 Có luôn hẹn giờ 3 / 5 / 10 giây, tự chụp theo chu kỳ, chụp kèm con trỏ chuột. Thanh chụp nổi trên màn hình nhưng **không lọt vào ảnh**, khỏi phải ẩn tay.
+
+**Thanh chụp bằng kính, thích dựng đâu thì dựng.** Có sẵn từ đầu: thanh chụp trong như kính, thấy mờ mờ thứ phía sau. Kéo chỗ sáu chấm tới mép nào là nó hít vào mép đó: trên dưới thì nằm ngang, trái phải thì tự đứng dọc. Lười kéo thì chọn trong menu **Vị trí thanh chụp**. Không đụng tới, nó trượt vào mép, chừa lại đúng một vạch nhỏ; để chuột lên vạch là nó ló ra. Rê tới nút nào có bong bóng mách tên và phím tắt nút đó. Lớp kính cần Windows 11 22H2 trở lên và hiệu ứng trong suốt đang bật; máy khác vẫn đủ trò, chỉ là màu đặc. Không ưng thì tắt **Tự ẩn thanh chụp ở mép màn hình**, thanh chụp về kiểu cũ, đứng yên một chỗ.
 
 Lười viết hướng dẫn? Chọn **Ghi hướng dẫn** trong menu của thanh chụp rồi cứ làm như bình thường: mỗi cú bấm thành một ảnh cửa sổ ngay trước lúc bấm, có vòng khoanh và sẵn câu "Hình 1: Bấm vào đây...". Bấm **Xong** là các bước mở ra trong editor, tối đa 30 bước, gộp hay bỏ bước trong **Điền chú thích**. Phím gõ không bị ghi, nhưng chữ đang hiện trên màn hình thì có trong ảnh nha.
 
@@ -172,19 +174,17 @@ Lưu được PNG, JPG, BMP, GIF, TIF và WebP không mất chất lượng: ả
 
 - Quay video mới có phần cơ bản: cắt được đầu đuôi và xuất GIF, nhưng chưa bỏ được khúc giữa. Webcam chưa có ô xem trước, chỉ thấy mình khi mở video.
 - Chỉ chạy trên Windows. Mới thử trên **Windows 11**, chưa thử Windows 10.
-- Đây là bản **0.3.0**, còn mới. Gặp bug thì [mở issue](https://github.com/thuanld/RustStoneCapture/issues), kèm ảnh chụp càng tốt (có app rồi đó 😏).
+- Đây là bản **0.4.0**, còn mới. Gặp bug thì [mở issue](https://github.com/thuanld/RustStoneCapture/issues), kèm ảnh chụp càng tốt (có app rồi đó 😏).
 - App không có mã kết nối mạng: ảnh nằm trên máy bạn. Mặc định ảnh lưu ở `Pictures\RustStone`.
 - Ảnh vừa đóng được giữ lại trên máy để sửa tiếp: 30 ảnh gần nhất, tối đa 14 ngày và 500 MB. Chúng **không mã hóa** và còn cả phần đã che hoặc cắt bỏ. Tắt hoặc xóa hết trong Cài đặt. Ảnh đang sửa mà chưa lưu ra file (chép thôi thì chưa tính) có bản nháp tạm, cũng không mã hóa, kể cả khi đã tắt phần giữ ảnh: máy sập hay Windows bị tắt ngang thì lần sau RustStone hỏi mở lại, còn đóng bình thường thì bản nháp bị xóa ngay. File `.rstone` cũng vậy, nên đừng gửi nó thay cho ảnh.
 
-## Tự build (bản 0.1.0)
-
-Từ bản 0.2.0, RustStone chỉ phát hành file exe, xài miễn phí. Mã nguồn trong repo này là của **bản 0.1.0**: có chụp và chỉnh ảnh, chưa có quay màn hình và các món mới ở trên.
+## Tự build
 
 Cần [Rust](https://rustup.rs) bản MSVC trên Windows:
 
 ```sh
-git clone https://github.com/thuanld/RustStoneCapture
-cd RustStoneCapture
+git clone https://github.com/thuanld/RustStoneCapture-full
+cd RustStoneCapture-full
 cargo build --release
 ```
 
@@ -203,10 +203,7 @@ cargo test --release --test desktop -- --ignored --test-threads=1
 
 ## Giấy phép
 
-- **File exe từ bản 0.2.1:** [miễn phí](LICENSE-EXE.txt) cho cá nhân, công ty và cả việc kiếm tiền. Chia sẻ file gốc thoải mái, nhưng không được bán hay sửa rồi phát hành lại.
-- **Mã nguồn trong repo này (bản 0.1.0) và file exe 0.1.0, 0.2.0:** giấy phép [MIT](LICENSE).
-
-Thành phần bên thứ ba ở [THIRD-PARTY.txt](THIRD-PARTY.txt).
+[Miễn phí](LICENSE) cho cá nhân, công ty và cả việc kiếm tiền. Chia sẻ file gốc thoải mái, nhưng không được bán hay sửa rồi phát hành lại. Thành phần bên thứ ba ở [THIRD-PARTY.txt](THIRD-PARTY.txt).
 
 RustStone lấy cảm hứng tính năng từ FastStone Capture nhưng là dự án độc lập, viết mới từ đầu, không liên quan tới FastStone Soft.
 
