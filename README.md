@@ -174,7 +174,7 @@ Lưu được PNG, JPG, BMP, GIF, TIF và WebP không mất chất lượng: ả
 
 - Quay video mới có phần cơ bản: cắt được đầu đuôi và xuất GIF, nhưng chưa bỏ được khúc giữa. Webcam chưa có ô xem trước, chỉ thấy mình khi mở video.
 - Chỉ chạy trên Windows. Mới thử trên **Windows 11**, chưa thử Windows 10.
-- Đây là bản **0.4.0**, còn mới. Gặp bug thì [mở issue](https://github.com/thuanld/RustStoneCapture/issues), kèm ảnh chụp càng tốt (có app rồi đó 😏).
+- Đây là bản **0.4.1**, còn mới. Gặp bug thì [mở issue](https://github.com/thuanld/RustStoneCapture/issues), kèm ảnh chụp càng tốt (có app rồi đó 😏).
 - App không có mã kết nối mạng: ảnh nằm trên máy bạn. Mặc định ảnh lưu ở `Pictures\RustStone`.
 - Ảnh vừa đóng được giữ lại trên máy để sửa tiếp: 30 ảnh gần nhất, tối đa 14 ngày và 500 MB. Chúng **không mã hóa** và còn cả phần đã che hoặc cắt bỏ. Tắt hoặc xóa hết trong Cài đặt. Ảnh đang sửa mà chưa lưu ra file (chép thôi thì chưa tính) có bản nháp tạm, cũng không mã hóa, kể cả khi đã tắt phần giữ ảnh: máy sập hay Windows bị tắt ngang thì lần sau RustStone hỏi mở lại, còn đóng bình thường thì bản nháp bị xóa ngay. File `.rstone` cũng vậy, nên đừng gửi nó thay cho ảnh.
 
