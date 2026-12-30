@@ -7,7 +7,7 @@
 **1 file exe. Khoảng 2 MB. Không cài đặt. Miễn phí.**
 
 [![Tải về](https://img.shields.io/github/v/release/thuanld/RustStoneCapture?label=T%E1%BA%A3i%20v%E1%BB%81&color=5B21B6)](https://github.com/thuanld/RustStoneCapture/releases/latest)
-[![Miễn phí](https://img.shields.io/badge/license-Freeware-4D7C0F)](LICENSE)
+[![Miễn phí](https://img.shields.io/badge/license-Freeware-4D7C0F)](LICENSE-EXE.txt)
 ![Windows 11](https://img.shields.io/badge/Windows-11-0284C7)
 ![Rust](https://img.shields.io/badge/made%20with-Rust-E11D48)
 
@@ -178,13 +178,15 @@ Lưu được PNG, JPG, BMP, GIF, TIF và WebP không mất chất lượng: ả
 - App không có mã kết nối mạng: ảnh nằm trên máy bạn. Mặc định ảnh lưu ở `Pictures\RustStone`.
 - Ảnh vừa đóng được giữ lại trên máy để sửa tiếp: 30 ảnh gần nhất, tối đa 14 ngày và 500 MB. Chúng **không mã hóa** và còn cả phần đã che hoặc cắt bỏ. Tắt hoặc xóa hết trong Cài đặt. Ảnh đang sửa mà chưa lưu ra file (chép thôi thì chưa tính) có bản nháp tạm, cũng không mã hóa, kể cả khi đã tắt phần giữ ảnh: máy sập hay Windows bị tắt ngang thì lần sau RustStone hỏi mở lại, còn đóng bình thường thì bản nháp bị xóa ngay. File `.rstone` cũng vậy, nên đừng gửi nó thay cho ảnh.
 
-## Tự build
+## Tự build (bản 0.1.0)
+
+Từ bản 0.2.0, RustStone chỉ phát hành file exe, xài miễn phí. Mã nguồn trong repo này là của **bản 0.1.0**: có chụp và chỉnh ảnh, chưa có quay màn hình và các món mới ở trên.
 
 Cần [Rust](https://rustup.rs) bản MSVC trên Windows:
 
 ```sh
-git clone https://github.com/thuanld/RustStoneCapture-full
-cd RustStoneCapture-full
+git clone https://github.com/thuanld/RustStoneCapture
+cd RustStoneCapture
 cargo build --release
 ```
 
@@ -203,7 +205,10 @@ cargo test --release --test desktop -- --ignored --test-threads=1
 
 ## Giấy phép
 
-[Miễn phí](LICENSE) cho cá nhân, công ty và cả việc kiếm tiền. Chia sẻ file gốc thoải mái, nhưng không được bán hay sửa rồi phát hành lại. Thành phần bên thứ ba ở [THIRD-PARTY.txt](THIRD-PARTY.txt).
+- **File exe từ bản 0.2.1:** [miễn phí](LICENSE-EXE.txt) cho cá nhân, công ty và cả việc kiếm tiền. Chia sẻ file gốc thoải mái, nhưng không được bán hay sửa rồi phát hành lại.
+- **Mã nguồn trong repo này (bản 0.1.0) và file exe 0.1.0, 0.2.0:** giấy phép [MIT](LICENSE).
+
+Thành phần bên thứ ba ở [THIRD-PARTY.txt](THIRD-PARTY.txt).
 
 RustStone lấy cảm hứng tính năng từ FastStone Capture nhưng là dự án độc lập, viết mới từ đầu, không liên quan tới FastStone Soft.
 
